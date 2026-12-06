@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.rutbot/rutbot",
+  "title": "Rutbot - SEO & GEO Audit",
+  "description": "SEO and GEO audit: evidence and ready fixes for Google and AI search, with live page rechecks.",
+  "version": "1.0.1",
+  "websiteUrl": "https://rutbot.app/en/mcp-server",
+  "icons": [
+    {
+      "src": "https://rutbot.app/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://rutbot.app/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/follownabil/rutbot-mcp",
+    "source": "github"
+  }
+}
