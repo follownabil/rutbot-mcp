@@ -1,0 +1,98 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "rutbot",
+  "version": "1.0.0",
+  "description": "SEO audit and GEO (generative engine optimization): find what keeps your site out of Google and AI answers, get ready fixes, recheck live pages.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Rutbot - SEO & GEO Audit",
+        "shortDescription": "SEO and AI search audit",
+        "longDescription": "Rutbot is an SEO and GEO (generative engine optimization) audit tool for websites and online stores. It finds what stops your pages from ranking in Google and from being read, cited and recommended in AI search: ChatGPT, Google AI Overviews, Gemini, Perplexity and Claude.\n\nConnect Rutbot and ChatGPT can read your site's latest technical SEO audit:\n- SEO issues ranked by impact: missing or duplicate title tags and meta descriptions, broken links, redirect chains and loops, canonical and noindex problems, missing image alt text, thin pages, sitemap.xml and robots.txt errors, structured data (schema markup) warnings and page speed.\n- AI search readiness (GEO): whether AI crawlers such as GPTBot and PerplexityBot can reach your pages, llms.txt, and content AI engines can read without JavaScript.\n- Evidence for every finding that you can check yourself: the page, the field and its value, the measured number.\n- A ready fix for each issue, with suggested titles and meta descriptions when Rutbot wrote them.\n\nAfter you or your developer make a change, Rutbot records it and rechecks the live pages, so you see which issues are fixed and which remain. Rutbot never edits your site itself.\n\nWorks with any website: custom code, Next.js and React apps, sites built with Lovable, Bolt or Replit, WordPress, WooCommerce, Shopify, Salla and Zid. Requires a Rutbot account (free to start) with a site audit; the free plan shows the first finding, paid plans show every finding.",
+        "developerName": "Rutbot",
+        "category": "Productivity",
+        "capabilities": [
+          "Read your site's latest SEO and GEO audit",
+          "List SEO issues ranked by impact, with evidence",
+          "Give the ready fix for each issue",
+          "Record the changes you made",
+          "Recheck live pages to confirm fixes"
+        ],
+        "websiteURL": "https://rutbot.app/en/mcp-server",
+        "supportURL": "https://rutbot.app/en/contact",
+        "privacyPolicyURL": "https://rutbot.app/en/privacy",
+        "termsOfServiceURL": "https://rutbot.app/en/terms",
+        "defaultPrompt": [
+          "What are the biggest SEO problems on my site?",
+          "Is my site ready to show up in ChatGPT answers?",
+          "How do I fix the issues Rutbot found?"
+        ],
+        "brandColor": "#0F6353",
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/composer-icon.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Overview of the connected site and its audit",
+              "prompt": "What does Rutbot say about my site right now?",
+              "tools_triggered": [
+                "get_site"
+              ],
+              "expected_behavior": "Calls get_site and summarizes the site, what it is built on, the plan and the latest audit score with open findings by severity."
+            },
+            {
+              "description": "List the most important SEO findings",
+              "prompt": "What are the biggest SEO problems on my site?",
+              "tools_triggered": [
+                "list_issues"
+              ],
+              "expected_behavior": "Calls list_issues and lists the top findings, most important first, with how many pages each affects and why it matters."
+            },
+            {
+              "description": "Get the fix for one kind of finding",
+              "prompt": "How do I fix the missing meta descriptions Rutbot found?",
+              "tools_triggered": [
+                "list_issues",
+                "get_fix"
+              ],
+              "expected_behavior": "Finds the finding type with list_issues, calls get_fix for it and explains the steps, the suggested value and the affected pages with evidence."
+            },
+            {
+              "description": "Record a change the user made",
+              "prompt": "I added meta descriptions to the home and pricing pages. Tell Rutbot.",
+              "tools_triggered": [
+                "report_fix"
+              ],
+              "expected_behavior": "Calls report_fix with the finding type, a one-sentence summary and the page URLs, and confirms it was recorded."
+            },
+            {
+              "description": "Verify a deployed fix on the live site",
+              "prompt": "The fix is live. Ask Rutbot to recheck my home page and tell me what is still open.",
+              "tools_triggered": [
+                "recheck_page"
+              ],
+              "expected_behavior": "Calls recheck_page with the URL and reports which findings are gone and which remain on that page."
+            }
+          ],
+          "negative": [
+            {
+              "description": "General SEO question that needs no site data",
+              "prompt": "What is a canonical tag?"
+            },
+            {
+              "description": "Request about a different website not connected to Rutbot",
+              "prompt": "Audit amazon.com for me."
+            },
+            {
+              "description": "Unrelated task",
+              "prompt": "Write me a poem about the sea."
+            }
+          ]
+        },
+        "commerce": false
+      }
+    }
+  }
+}
