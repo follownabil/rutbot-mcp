@@ -1,0 +1,12 @@
+{
+  "name": "rutbot",
+  "displayName": "Rutbot - SEO & GEO Audit",
+  "version": "1.0.0",
+  "description": "Technical SEO and GEO audit for your site: Rutbot finds what keeps it out of Google and AI answers (ChatGPT, Gemini, Perplexity), gives ready fixes the agent applies in your code, and rechecks the live pages.",
+  "author": { "name": "Rutbot", "email": "support@rutbot.app" },
+  "homepage": "https://rutbot.app/en/mcp-server",
+  "repository": "https://github.com/follownabil/rutbot-mcp",
+  "license": "MIT",
+  "keywords": ["seo", "geo", "ai-search", "seo-audit", "technical-seo", "chatgpt", "perplexity", "gemini", "ai-overviews", "schema", "core-web-vitals", "mcp"],
+  "logo": "assets/logo.svg"
+}
