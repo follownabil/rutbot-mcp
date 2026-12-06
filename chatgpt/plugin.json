@@ -8,7 +8,7 @@
       "interface": {
         "displayName": "Rutbot - SEO & GEO Audit",
         "shortDescription": "SEO and AI search audit",
-        "longDescription": "Rutbot is an SEO and GEO (generative engine optimization) audit tool for websites and online stores. It finds what stops your pages from ranking in Google and from being read, cited and recommended in AI search: ChatGPT, Google AI Overviews, Gemini, Perplexity and Claude.\n\nConnect Rutbot and ChatGPT can read your site's latest technical SEO audit:\n- SEO issues ranked by impact: missing or duplicate title tags and meta descriptions, broken links, redirect chains and loops, canonical and noindex problems, missing image alt text, thin pages, sitemap.xml and robots.txt errors, structured data (schema markup) warnings and page speed.\n- AI search readiness (GEO): whether AI crawlers such as GPTBot and PerplexityBot can reach your pages, llms.txt, and content AI engines can read without JavaScript.\n- Evidence for every finding that you can check yourself: the page, the field and its value, the measured number.\n- A ready fix for each issue, with suggested titles and meta descriptions when Rutbot wrote them.\n\nAfter you or your developer make a change, Rutbot records it and rechecks the live pages, so you see which issues are fixed and which remain. Rutbot never edits your site itself.\n\nWorks with any website: custom code, Next.js and React apps, sites built with Lovable, Bolt or Replit, WordPress, WooCommerce, Shopify, Salla and Zid. Requires a Rutbot account (free to start) with a site audit; the free plan shows the first finding, paid plans show every finding.",
+        "longDescription": "Rutbot is an SEO and GEO (generative engine optimization) audit tool for websites and online stores. It finds what stops your pages from ranking in Google and from being read, cited and recommended in AI search: ChatGPT, Google AI Overviews, Gemini, Perplexity and Claude.\n\nConnect Rutbot and ChatGPT can read your site's latest technical SEO audit:\n- SEO issues ranked by impact: missing or duplicate title tags and meta descriptions, broken links, redirect chains and loops, canonical and noindex problems, missing image alt text, thin pages, sitemap.xml and robots.txt errors, structured data (schema markup) warnings and page speed.\n- AI search readiness (GEO): whether AI crawlers such as GPTBot and PerplexityBot can reach your pages, llms.txt, and content AI engines can read without JavaScript.\n- Evidence for every finding that you can check yourself: the page, the field and its value, the measured number.\n- A ready fix for each issue, with suggested titles and meta descriptions when Rutbot wrote them.\n\nAfter you or your developer make a change, Rutbot records it and rechecks the live pages, so you see which issues are fixed and which remain. Rutbot never edits your site itself.\n\nWorks with any website: custom code, Next.js and React apps, sites built with Lovable, Bolt or Replit, WordPress, WooCommerce, Shopify, Salla and Zid. Requires a Rutbot account with a site audit of your website.",
         "developerName": "Rutbot",
         "category": "Productivity",
         "capabilities": [
@@ -92,7 +92,33 @@
           ]
         },
         "commerce": false
+      },
+      "onboardingSkill": "./skills/get-started/SKILL.md",
+      "publication": {
+        "release_notes": "First release: read your site's latest Rutbot SEO and GEO audit, list findings by impact with evidence, get the ready fix for each, record changes and recheck live pages."
       }
     }
-  }
+  },
+  "author": {
+    "name": "Rutbot",
+    "url": "https://rutbot.app/en"
+  },
+  "homepage": "https://rutbot.app/en/mcp-server",
+  "keywords": [
+    "seo",
+    "seo audit",
+    "geo",
+    "generative engine optimization",
+    "ai seo",
+    "technical seo",
+    "site audit",
+    "ai search",
+    "chatgpt seo",
+    "meta description",
+    "broken links",
+    "schema markup",
+    "sitemap",
+    "robots.txt",
+    "llms.txt"
+  ]
 }
