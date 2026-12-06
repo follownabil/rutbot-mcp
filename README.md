@@ -1,4 +1,4 @@
-# Rutbot MCP server - SEO & GEO audit for AI coding agents
+# Rutbot MCP server - SEO audit and GEO (AI SEO) for Claude, Cursor and Cline
 
 [Rutbot](https://rutbot.app) audits websites and online stores for **technical SEO** and **GEO (generative engine optimization)**: what stops your pages from ranking in Google and from being read, cited and recommended in AI search (ChatGPT, Google AI Overviews, Gemini, Perplexity and Claude).
 
