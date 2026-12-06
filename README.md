@@ -2,7 +2,7 @@
 
 [![mcptry](https://mcptry.com/badge/app.rutbot/rutbot)](https://mcptry.com/servers/app.rutbot/rutbot) [![Glama score](https://glama.ai/mcp/connectors/app.rutbot/rutbot/badges/score.svg)](https://glama.ai/mcp/connectors/app.rutbot/rutbot)
 
-[Rutbot](https://rutbot.app) audits websites and online stores for **technical SEO** and **GEO (generative engine optimization)**: what stops your pages from ranking in Google and from being read, cited and recommended in AI search (ChatGPT, Google AI Overviews, Gemini, Perplexity and Claude).
+[Rutbot](https://rutbot.app/en) audits websites and online stores for **technical SEO** and **GEO (generative engine optimization)**: what stops your pages from ranking in Google and from being read, cited and recommended in AI search (ChatGPT, Google AI Overviews, Gemini, Perplexity and Claude).
 
 This MCP server lets your AI agent (Claude, Cursor, Cline, VS Code, Windsurf and any MCP client) read your site's latest Rutbot audit, fix each finding in your code, and have Rutbot recheck the live pages.
 
@@ -47,7 +47,7 @@ claude mcp add --transport http rutbot https://rutbot.app/mcp
 
 **Cline, VS Code, Windsurf and other clients:** add a remote (Streamable HTTP) server with the URL `https://rutbot.app/mcp`. See [llms-install.md](llms-install.md).
 
-On first use your client opens Rutbot's sign-in: create a free account at [rutbot.app](https://rutbot.app), pick the site and approve. Each connection is tied to the one site you approve and can be disconnected at any time from Rutbot.
+On first use your client opens Rutbot's sign-in: create a free account at [rutbot.app](https://rutbot.app/en), pick the site and approve. Each connection is tied to the one site you approve and can be disconnected at any time from Rutbot.
 
 ## Try it
 
@@ -78,4 +78,4 @@ A free Rutbot account with a site audit is enough to connect. The free plan show
 - **الدليل:** كل مشكلة معها الصفحة والقيمة التي يمكنك التحقق منها بنفسك.
 - **الإصلاح:** خطوات جاهزة لكل مشكلة، والوكيل هو الذي يعدل الكود، ورتبوت يتحقق.
 
-ابدأ بحساب مجاني على [rutbot.app](https://rutbot.app).
+ابدأ بحساب مجاني على [rutbot.app](https://rutbot.app/en).
