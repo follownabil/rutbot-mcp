@@ -1,5 +1,7 @@
 # Rutbot MCP server - SEO audit and GEO (AI SEO) for Claude, Cursor and Cline
 
+[![mcptry](https://mcptry.com/badge/app.rutbot/rutbot)](https://mcptry.com/servers/app.rutbot/rutbot) [![Glama score](https://glama.ai/mcp/connectors/app.rutbot/rutbot/badges/score.svg)](https://glama.ai/mcp/connectors/app.rutbot/rutbot)
+
 [Rutbot](https://rutbot.app) audits websites and online stores for **technical SEO** and **GEO (generative engine optimization)**: what stops your pages from ranking in Google and from being read, cited and recommended in AI search (ChatGPT, Google AI Overviews, Gemini, Perplexity and Claude).
 
 This MCP server lets your AI agent (Claude, Cursor, Cline, VS Code, Windsurf and any MCP client) read your site's latest Rutbot audit, fix each finding in your code, and have Rutbot recheck the live pages.
