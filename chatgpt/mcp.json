@@ -6,7 +6,15 @@
       "url": "https://rutbot.app/mcp",
       "extensions": {
         "com.openai": {
-          "auth": { "type": "oauth", "client": { "mode": "dcr" } }
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://rutbot.app/oauth/authorize",
+            "tokenUrl": "https://rutbot.app/api/public/oauth/token",
+            "registrationUrl": "https://rutbot.app/api/public/oauth/register",
+            "client": {
+              "mode": "dcr"
+            }
+          }
         }
       }
     }
