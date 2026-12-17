@@ -3,14 +3,14 @@
   "mcpServers": {
     "rutbot": {
       "type": "streamable-http",
-      "url": "https://rutbot.app/mcp",
+      "url": "https://my.rutbot.app/mcp",
       "extensions": {
         "com.openai": {
           "auth": {
             "type": "oauth",
-            "authorizationUrl": "https://rutbot.app/oauth/authorize",
-            "tokenUrl": "https://rutbot.app/api/public/oauth/token",
-            "registrationUrl": "https://rutbot.app/api/public/oauth/register",
+            "authorizationUrl": "https://my.rutbot.app/api/auth/oauth2/authorize",
+            "tokenUrl": "https://my.rutbot.app/api/auth/oauth2/token",
+            "registrationUrl": "https://my.rutbot.app/api/auth/oauth2/register",
             "client": {
               "mode": "dcr"
             }
