@@ -12,7 +12,7 @@ The old address, `https://rutbot.app/mcp`, still works for agents connected befo
 
 **ChatGPT:** open [Rutbot in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b183c72de9c81918b2a85d1f81f1b1a) and choose Connect.
 
-**Claude** (web and Desktop): Settings, then Connectors, then Add custom connector, with the URL `https://my.rutbot.app/mcp`.
+**Claude** (web and Desktop): open [Rutbot in Claude](https://claude.ai/directory/rutbot-seo) and add it. That listing still runs on the earlier server, so for every tool go to Settings, then Connectors, then Add custom connector, and paste `https://my.rutbot.app/mcp`.
 
 **Claude Code:**
 
