@@ -1,8 +1,8 @@
 {
   "name": "rutbot",
-  "displayName": "Rutbot - SEO & GEO Audit",
-  "version": "1.0.0",
-  "description": "SEO audit and GEO (generative engine optimization) for Cursor: find and fix the technical SEO issues that keep your site out of Google and AI search (ChatGPT, AI Overviews, Gemini, Perplexity), then recheck the live pages.",
+  "displayName": "Rutbot - SEO & AI visibility",
+  "version": "1.1.0",
+  "description": "SEO for Cursor: audit your website, fix the issues in your code and recheck the live pages. Also keyword research, rank tracking, AI visibility and Search Console data.",
   "author": {
     "name": "Rutbot",
     "email": "support@rutbot.app"
@@ -13,6 +13,9 @@
   "keywords": [
     "seo",
     "seo-audit",
+    "keyword-research",
+    "rank-tracking",
+    "search-console",
     "technical-seo",
     "ai-seo",
     "geo",
