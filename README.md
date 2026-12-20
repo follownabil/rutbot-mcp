@@ -78,4 +78,4 @@ A free Rutbot account with a site audit is enough to connect. The free plan show
 - **الدليل:** كل مشكلة معها الصفحة والقيمة التي يمكنك التحقق منها بنفسك.
 - **الإصلاح:** خطوات جاهزة لكل مشكلة، والوكيل هو الذي يعدل الكود، ورتبوت يتحقق.
 
-ابدأ بحساب مجاني على [rutbot.app](https://rutbot.app/en).
+ابدأ بحساب مجاني على [رتبوت AI](https://rutbot.app/en).
